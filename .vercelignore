@@ -1,0 +1,5 @@
+docs/
+qa/
+.taste-skill/
+design-backups/
+*.log

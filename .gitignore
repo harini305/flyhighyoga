@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.vercel/
+.taste-skill/
+*.log
+.env*
+# source-audit originals stay local (large, unmodified originals)
+docs/source-audit/original-assets/
+docs/source-audit/raw/
+docs/source-audit/screenshots/
+qa/
+# audit documents and working notes stay local, out of the repo and the deploy
+docs/
+design-backups/
