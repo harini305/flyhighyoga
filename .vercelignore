@@ -1,3 +1,9 @@
+# Vercel uses this file instead of .gitignore for CLI uploads
+node_modules/
+.next/
+out/
+.vercel/
+.env*
 docs/
 qa/
 .taste-skill/
